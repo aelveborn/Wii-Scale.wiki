@@ -1,12 +1,21 @@
 We will be using a Raspberry Pi model B for this guide.
 
+Upgrade Raspberry Pi
+
+    sudo apt-get update && sudo apt-get upgrade
+
 Install node.js and node package manager:
 
-    sudo apt-get install node
+    wget http://node-arm.herokuapp.com/node_0.10.36_armhf.deb
+    sudo dpkg -i node_0.10.36_armhf.deb
 
 Clone Wii-Scale git repository:
 
-    git clone https://github.com/aelveborn/Wii-Scale
+    git clone https://github.com/aelveborn/Wii-Scale.git
 
-npm install
-python setup.py install
+Install Wii-Scale:
+
+    cd Wii-Scale/
+    npm install
+    python setup.py install
+
