@@ -12,6 +12,7 @@ Install node.js and node package manager:
 Install python-pip:
 
     sudo apt-get install python-pip
+    sudo apt-get install python-bluez
 
 Clone Wii-Scale git repository:
 
