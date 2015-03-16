@@ -1,5 +1,7 @@
 We will be using a Raspberry Pi model B for this guide.
 
+## Install Wii-Scale
+
 Upgrade Raspberry Pi
 
     sudo apt-get update && sudo apt-get upgrade
