@@ -60,3 +60,9 @@ If it wont find your Wii Balance Board it either not compatible with your blueto
 
 Run `hcitool dev` to see if you have any working bluetooth devices.
 
+    sudo apt-get install rfkill
+    rfkill list
+    hciconfig hci0 up
+
+
+
