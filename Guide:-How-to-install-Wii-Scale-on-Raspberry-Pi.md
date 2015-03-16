@@ -52,5 +52,11 @@ Add `@reboot /usr/bin/sudo -u pi -H /usr/local/bin/forever start -c "npm start" 
 
 Reboot and it should be up and running if everything worked fine.
 
+## Installing Bluetooth dongle
 
+If it wont find your Wii Balance Board it either not compatible with your bluetooth dongle or it's not installed correct. This is a universal solution, it may not apply to your device.
+
+    sudo apt-get install -y bluetooth bluez-utils blueman
+
+Run `hcitool dev` to see if you have any working bluetooth devices.
 
