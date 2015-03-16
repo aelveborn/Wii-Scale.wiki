@@ -24,10 +24,31 @@ Install Wii-Scale:
     npm install
     sudo python setup.py install
 
-Lets open upp the Wii-Scale to be accessable from the outside. Since it's a Raspberry you probably run it headless.
+Lets open upp the Wii-Scale to be accessable from the outside. Since it's a Raspberry you probably run it headless:
 
     npm config set wii-scale:host 0.0.0.0
 
-    sudo iptables -A OUTPUT -p tcp  --dport 8080 -j ACCEPT
-    sudo iptables -A INPUT -p tcp  --dport 8080 -j ACCEPT
-    sudo iptables -A OUTPUT -p tcp  --sport 8080 -j ACCEPT
+Now start Wii-Scale and test the website:
+
+    npm start
+
+## Run on boot
+
+Install forever:
+
+    sudo -i npm install forever -g
+
+Test to start Wii-Scale with forever. Replace the path with your actual path to Wii-Scale:
+
+    forever start /home/pi/Wii-Scale/scripts/start.js
+
+Setup cronjob to run on boot, run:
+
+     crontab -u pi -e
+
+Add `@reboot /usr/bin/sudo -u pi -H /usr/local/bin/forever start /home/pi/Wii-Scale/scripts/start.js` to the document and save it by pressing `ctrl+x`, `y`.
+
+Reboot and it should be up and running if everything worked fine.
+
+
+
