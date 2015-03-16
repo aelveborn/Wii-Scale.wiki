@@ -46,7 +46,7 @@ Setup cronjob to run on boot, run:
 
      crontab -u pi -e
 
-Add `@reboot /usr/bin/sudo -u pi -H /usr/local/bin/forever start /home/pi/Wii-Scale/scripts/start.js` to the document and save it by pressing `ctrl+x`, `y`.
+Add `@reboot /usr/bin/sudo -u pi -H /usr/local/bin/forever start -c "npm start" /home/pi/Wii-Scale/` to the document and save it by pressing `ctrl+x`, `y`.
 
 Reboot and it should be up and running if everything worked fine.
 
