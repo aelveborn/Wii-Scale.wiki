@@ -1,4 +1,4 @@
-We will be using a Raspberry Pi model B for this guide.
+We will be using a Raspberry Pi model B for this guide with Raspbian (Debian Wheezy).
 
 ## Install Wii-Scale
 
@@ -50,13 +50,17 @@ Setup cronjob to run on boot, run:
 
 Add `@reboot /usr/bin/sudo -u pi -H /usr/local/bin/forever start -c "npm start" /home/pi/Wii-Scale/` to the document and save it by pressing `ctrl+x`, `y`.
 
-Reboot and it should be up and running if everything worked fine.
+Reboot and it should be up and running if everything worked out fine.
 
 ## Installing Bluetooth dongle
 
 If it wont find your Wii Balance Board it either not compatible with your bluetooth dongle or it's not installed correct. This is a universal solution, it may not apply to your device.
 
     sudo apt-get install -y bluetooth bluez-utils blueman
+
+Optional - There is other driverpacks and I needed to install 'firmware-atheros' for my Trust Bluetooth 3.0 usb dongle:
+
+    sudo apt-get install firmware-atheros
 
 Run `hcitool dev` to see if you have any working bluetooth devices.
 
