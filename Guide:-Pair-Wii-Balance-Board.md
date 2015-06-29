@@ -19,7 +19,7 @@ Apply [this patch](https://github.com/pcacjr/bluez/commit/c70a4afe4328053f462d8e
     wget -O event.c https://raw.githubusercontent.com/pcacjr/bluez/c70a4afe4328053f462d8e30a0a787245aa7b948/src/event.c
     cd ..
 
-Install bluez:
+Compile bluez:
 
     ./configure --enable-test
     make
