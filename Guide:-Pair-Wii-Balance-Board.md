@@ -8,6 +8,10 @@ Install dependencies:
 
     sudo apt-get install build-essential libdbus-1-dev libglib2.0-dev check checkinstall
 
+TODO: For v5
+
+    sudo apt-get install libudev-dev
+
 Get the source code for bluez:
 
     wget -O bluez-4.101.tar.xz http://www.kernel.org/pub/linux/bluetooth/bluez-4.101.tar.xz
