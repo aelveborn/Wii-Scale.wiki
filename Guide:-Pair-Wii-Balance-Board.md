@@ -41,7 +41,7 @@ If your hci0 address is `AA:BB:CC:DD:EE:FF` then your pin is `$FFEEDDCCBBAA`.
 
 Now try to connect to your wii balance board with (replace hci0 and hash with your own):
 
-    /test/simple-agent hci0 AA:BB:CC:DD:EE:FF
+    ./test/simple-agent hci0 AA:BB:CC:DD:EE:FF
 
 The run Wii-Scale:
 
@@ -50,7 +50,7 @@ The run Wii-Scale:
 
 If it doesn't work, run this command and try to connect again:
 
-    /test/simple-agent hci0 AA:BB:CC:DD:EE:FF remove
+    ./test/simple-agent hci0 AA:BB:CC:DD:EE:FF remove
 
 If everything worked out, add your wii balance board as a trusted device:
 
