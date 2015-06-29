@@ -33,9 +33,9 @@ Check your hci-number. Usually hci0:
 
 If your hci0 address is `AA:BB:CC:DD:EE:FF` then your pin is `$FFEEDDCCBBAA`. 
 
-### Connect to your wii balance board
+### Connect to your Wii Balance Board
 
-Now try to connect to your wii balance board with (replace hci0 and hash wth your own):
+Now try to connect to your wii balance board with (replace hci0 and hash with your own):
 
     /test/simple-agent hci0 AA:BB:CC:DD:EE:FF
 
