@@ -31,7 +31,7 @@ Check your hci-number. Usually hci0:
 
     hcitool dev
 
-If your hci0 address is 'AA:BB:CC:DD:EE:FF' then your wii balance board bluetooth pin is '$FFEEDDCCBBAA'. 
+If your hci0 address is 'AA:BB:CC:DD:EE:FF' then your pin is '$FFEEDDCCBBAA'. 
 
 ### Connect to your wii balance board
 
