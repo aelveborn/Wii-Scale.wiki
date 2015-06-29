@@ -6,16 +6,12 @@ If you pair your wii balance board to your computer or Raspberry Pi you dont nee
 
 Install dependencies:
 
-    sudo apt-get install build-essential libdbus-1-dev check checkinstall
+    sudo apt-get install build-essential libdbus-1-dev libglib2.0-dev check checkinstall
 
-Get bluez source code:
+Get the source code for bluez:
 
-    mkdir bluez
-    cd bluez
-
-Download the source:
-
-    apt-get source bluez
+    wget -O bluez-4.101.tar.xz http://www.kernel.org/pub/linux/bluetooth/bluez-4.101.tar.xz
+    tar xf bluez-4.101.tar.xz
 
 Apply [this patch](https://github.com/pcacjr/bluez/commit/c70a4afe4328053f462d8e30a0a787245aa7b948) by doing the following: 
 
@@ -35,7 +31,7 @@ Check your hci-number. Usually hci0:
 
     hcitool dev
 
-If your hci0 address is 'AA:BB:CC:DD:EE:FF' then your wii balance board bluetooth pin i '$FFEEDDCCBBAA'. 
+If your hci0 address is 'AA:BB:CC:DD:EE:FF' then your wii balance board bluetooth pin is '$FFEEDDCCBBAA'. 
 
 ### Connect to your wii balance board
 
@@ -45,7 +41,8 @@ Now try to connect to your wii balance board with (replace hci0 and hash wth you
 
 The run Wii-Scale:
 
-    npm start -a "AA:BB:CC:DD:EE:FF"
+    npm config set wii-scale:address AA:BB:CC:DD:EE:FF
+    npm start
 
 If it doesn't work, run this command and try to connect again:
 
