@@ -7,4 +7,5 @@ Welcome to the Wii-Scale wiki!
 ## Useful links
 
 [List of Working Bluetooth Devices](http://wiibrew.org/wiki/List_of_Working_Bluetooth_Devices)
+
 [Ubuntu Bluetooth Pairing Guides](https://help.ubuntu.com/community/BluetoothSetup)
