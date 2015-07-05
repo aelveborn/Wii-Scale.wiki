@@ -23,8 +23,7 @@ Clone Wii-Scale git repository:
 Install Wii-Scale:
 
     cd Wii-Scale/
-    npm install
-    sudo python setup.py install
+    sudo npm install --production
 
 Lets open upp the Wii-Scale to be accessable from the outside. Since it's a Raspberry you probably run it headless:
 
