@@ -23,6 +23,7 @@ Clone Wii-Scale git repository:
 Install Wii-Scale:
 
     cd Wii-Scale/
+    sudo python setup.py install
     sudo npm install --production
 
 Lets open upp the Wii-Scale to be accessable from the outside. Since it's a Raspberry you probably run it headless:
@@ -66,6 +67,5 @@ Run `hcitool dev` to see if you have any working bluetooth devices.
     sudo apt-get install rfkill
     rfkill list
     hciconfig hci0 up
-
 
 
