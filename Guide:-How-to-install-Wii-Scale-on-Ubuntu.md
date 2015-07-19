@@ -1,0 +1,1 @@
+# Guide: How to install Wii Scale on Raspberry Pi
