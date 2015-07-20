@@ -1,6 +1,6 @@
 This guide is written for Ubuntu 15.04
 
-# Dependencies
+## Dependencies
 
 Install python and pythons pip package manager:
 
@@ -11,7 +11,7 @@ Install node.js with node package manager (npm):
 
     sudo apt-get install nodejs
 
-# Install Wii-Scale
+## Install Wii-Scale
 
 This will install Wii-Scale with only the files you need to run it. For developer install, check the readme.md.
 
@@ -22,7 +22,7 @@ If you whant to be able to access Wii-Scale from other devices like your mobile,
 
     npm config set wii-scale:host 0.0.0.0
 
-# Run
+## Run
 
     npm start
 
