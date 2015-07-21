@@ -5,6 +5,7 @@ This guide is written for Ubuntu 15.04
 Install python and pythons pip package manager:
 
     sudo apt-get install python
+    sudo apt-get install python-dev
     sudo apt-get install python-pip
 
 Install node.js with node package manager (npm):
@@ -26,4 +27,4 @@ If you whant to be able to access Wii-Scale from other devices like your mobile,
 
     npm start
 
-Now the web server and Wii-Scale should be up and running at http://localhost:8080 or http://<your-ip-address>:8080
+Now the web server and Wii-Scale should be up and running at http://localhost:8080
