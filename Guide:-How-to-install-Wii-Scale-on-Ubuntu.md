@@ -7,6 +7,7 @@ Install python and pythons pip package manager:
     sudo apt-get install python
     sudo apt-get install python-dev
     sudo apt-get install python-pip
+    sudo apt-get install python-bluez
 
 Install node.js with node package manager (npm):
 
