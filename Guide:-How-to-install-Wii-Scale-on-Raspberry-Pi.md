@@ -26,7 +26,7 @@ Install Wii-Scale:
     sudo python setup.py install
     sudo npm install --production
 
-Lets open upp the Wii-Scale to be accessable from the outside. Since it's a Raspberry you probably run it headless:
+Lets open up the Wii-Scale to be accessible from the outside. Since it's a Raspberry you probably run it headless:
 
     npm config set wii-scale:host 0.0.0.0
 
