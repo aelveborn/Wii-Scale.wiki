@@ -1,10 +1,10 @@
-This guide is written for Ubuntu 15.04
+This guide is written for Ubuntu 16.04 LTS and later.
 
 ## Dependencies
 
 Install dependency libraries:
 
-    sudo apt-get install xwiimote-dev libboost-program-options-dev libglibmm-2.4-dev libssl-dev cppcheck
+    sudo apt-get install libxwiimote-dev libboost-program-options-dev libglibmm-2.4-dev libssl-dev cppcheck
 
 Install node.js with node package manager (npm):
 
