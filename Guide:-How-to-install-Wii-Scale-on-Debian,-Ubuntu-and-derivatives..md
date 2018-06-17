@@ -31,4 +31,4 @@ Run
     npm start
 
 
-Now the web server and Wii-Scale should be up and running at http://localhost:8080
+Now the web server and Wii-Scale should be up and running at http://localhost:8080. You can pair your wii-remote through the standard Bluetooth Device Manager
