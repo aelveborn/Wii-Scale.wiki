@@ -91,12 +91,12 @@ Install forever:
 
 Test to start Wii-Scale with forever.
 
-    forever start /opt/Wii-Scale/scripts/start.js
+    forever start -c "npm start" /opt/Wii-Scale/
 
 Setup cronjob to run on boot, run:
 
      crontab -u pi -e
 
-Add `@reboot /usr/bin/sudo -u pi -H /usr/local/bin/forever start -c "npm start" /home/pi/Wii-Scale/` to the document and save it by pressing `ctrl+x`, `y`.
+And select 'nano' as your editor. Add `@reboot /usr/bin/sudo -u pi -H /usr/local/bin/forever start -c "npm start" /opt/Wii-Scale/` to the document and save it by pressing `ctrl+x`, `y`.
 
 Reboot and it should be up and running if everything worked out fine.
