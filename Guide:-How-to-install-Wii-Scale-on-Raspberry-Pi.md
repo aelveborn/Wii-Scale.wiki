@@ -46,7 +46,7 @@ Allow non-local web browsers to access the application:
 
 Before we start the application, we need to connect the Wii Balance Board:
 
-    bluetoothctl
+    sudo bluetoothctl
 
 Prepare the bluetooth controller for pairing:
 
