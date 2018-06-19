@@ -83,6 +83,8 @@ Now start Wii-Scale and test the website:
 
 ## Run on boot
 
+### WARNING: The following is currently not working correctly, respawning the process every few seconds. Please look at alternative methods such as systemd to manage this while we write a more up-to-date guide.
+
 It is obviously more convenient to have the application start automatically on every boot.
 
 Install forever:
